@@ -1,0 +1,1 @@
+Bienvenu sur l'espace d'échange de la formation Python pour les SHS
